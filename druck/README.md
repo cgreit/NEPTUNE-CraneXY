@@ -2,7 +2,16 @@
 
 **Nur für Maß- und Bewegungsproben am Tisch.** Die Teile dürfen weder das Bett tragen noch als endgültige Halter am Drucker laufen. Alle STL liegen bereits flach mit den Bohrungen nach oben. In Millimetern importieren, ohne automatische Neuausrichtung und ohne Skalierung.
 
-## 1. Erst die beiden kleinen Proben drucken
+## 1. Platte A einmal drucken
+
+[3MF mit vier getrennten Objekten](A_Druckplatte.3mf) · [Startanleitung](Start.txt)
+
+Die Platte enthält 01, 01b, 02 und 04. Alternativ die benötigten STL einzeln wählen. Die 3MF enthält nur Geometrie in Millimetern. Eigenes Drucker- und Materialprofil auswählen. Bei schon gedruckten 01 und 02 nur die folgenden beiden Teile ergänzen.
+
+- [01b · Wagenlehre 27 × 27](vergleich/01b_Wagen_27x27_zwei_Kerben.stl) mit zwei Kerben an einer Kante. Das 26er Gegenstück ist glatt. Beide Lehren auflegen und alle vier Gewinde gleichzeitig vergleichen. Bei zwei gleich großen runden Bohrungen den Abstand über die Außenkanten und die lichte Weite an den Innenkanten addieren und halbieren. Waagerecht und senkrecht getrennt messen. Die Lehren mit Spiel ersetzen diese Messung nicht.
+- [04 · Sichtprobe Druckkopf](vergleich/04_Kopf_Sichtprobe.stl) mit einer Kerbe oben. 52 × 33,5 × 2 mm, drei Öffnungen Ø 3,6. Vor den kalten, stromlosen Kopf halten. Zwei Öffnungen oben mit 15 mm Abstand und eine mittig 25,5 mm tiefer. Frontal auf alle drei Buchsen schauen. Kontakt zu Platine, Steckern und Leitungen vermeiden. Nicht verschrauben, nicht als Bohrschablone verwenden. [Maßbezüge](../docs/kopf.md)
+
+### Die beiden ursprünglichen Proben
 
 ![Wagenschablone links und Lochstreifen rechts](../docs/bilder/03_Passproben.png)
 
@@ -31,11 +40,12 @@ Die Grundplatte ist 74 × 40 × 8 mm groß. Der Deckel misst 24 × 40 × 3,2 mm.
 
 ## Slicerprüfung
 
-Beide Platten wurden getrennt in OrcaSlicer 2.5.3 mit dem lokalen K2-Plus-Profil, 0,4-mm-Düse, Generic ASA, 0,20-mm-Schichten, vier Wänden, 15 % Füllung, ohne Brim und mit ausgeschalteten Stützen berechnet. Das sind Testeinstellungen für kleine Muster.
+Die beiden ursprünglichen Platten und die neue Platte A wurden getrennt in OrcaSlicer 2.5.3 mit dem lokalen K2-Plus-Profil, 0,4-mm-Düse, Generic ASA, 0,20-mm-Schichten, vier Wänden, 15 % Füllung, ohne Brim und mit ausgeschalteten Stützen berechnet. Das sind Testeinstellungen für kleine Muster.
 
 | Druckplatte | Schichten | ASA laut Slicer | Stützen | Dauer inkl. Vorbereitung |
 | --- | ---: | ---: | ---: | ---: |
-| Schablone und Streifen | 20 | 10,2 g | 0 g | ca. 36 min |
+| **A · alle vier Maßproben** | **20** | **15,6 g** | **0 g** | **ca. 49 min** |
+| Nur 01 und 02 | 20 | 10,2 g | 0 g | ca. 36 min |
 | Grundplatte und Deckel | 40 | 13,3 g | 0 g | ca. 41 min |
 
-Alle vier Netze sind geschlossen. Für beide Platten meldete der Slicer keine Warnungen. Das ersetzt keine reale Passungs- oder Belastungsprüfung. Ein kalibriertes ASA-Profil für das verwendete Material wählen, den Bauraum geschlossen halten und Abluft bzw. Raumlüftung sicherstellen. Hinweise zur [Verarbeitung von ASA](https://help.prusa3d.com/article/asa_1809).
+Alle sechs STL-Netze sind geschlossen. Für die genannten Platten meldete der Slicer keine Warnungen. Das ersetzt keine reale Passungs- oder Belastungsprüfung. Ein kalibriertes ASA-Profil für das verwendete Material wählen, den Bauraum geschlossen halten und Abluft bzw. Raumlüftung sicherstellen. Hinweise zur [Verarbeitung von ASA](https://help.prusa3d.com/article/asa_1809).
