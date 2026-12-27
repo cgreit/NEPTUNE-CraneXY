@@ -2,9 +2,13 @@
 
 CoreXY-Umbau eines ELEGOO Neptune 4 Max mit drei unabhängigen Z-Antrieben, einem wechselbaren Flachbanddruckkopf und Klipper. Ziel ist eine Druckfläche von 420 × 420 mm auf dem vorhandenen Bett.
 
-Der Fahrweg wurde im CAD geprüft. Die Halter am realen Druckkopf sind noch zu vermessen. [Messskizze und Abgleich der fünf Befestigungspunkte](docs/kopf.md) · [Druckbare Passproben](druck/README.md)
+**Jetzt druckbar** · [Platte A mit vier Maßproben als 3MF](druck/A_Druckplatte.3mf) · [Einzel-STL und bedingtes Tischmuster](druck/README.md) · [Kurzanleitung](druck/Start.txt)
 
-**Aktueller Stand · [420 × 420 mit importiertem Flachbandkopf](docs/flaeche.md)**
+**Entwurf 05** · [Modularer Kopf mit Micro-Swiss-Bauraum und separater Eddy](docs/kopf05.md)
+
+Die neue Wagenplatte nimmt einen abnehmbaren Träger mit eigener Luftführung auf. Die drei hinteren Schrauben des Kopfs und die zwei Haubenschrauben haben unterschiedliche Aufgaben. Die Düse erreicht im Modell 420 × 420 mm. Das tatsächliche Hotend, die Auflageflächen und die Lüfter sind noch zu vermessen. [Messskizze und Referenzen](docs/kopf.md)
+
+**Vorstudie 04b · [420 × 420 mit importiertem Flachbandkopf](docs/flaeche.md)**
 
 Die lokale Variante 04b unter `lokal/420/` kombiniert den Max/Plus-Referenzkopf mit einer erhöhten Brücke. Bei 443 und 444 mm zwischen den oberen Profilen erreicht der Kopf im Modell jeweils alle neun geprüften Düsenpositionen. Die [bemaßte Vorderansicht](docs/bilder/Rand420.svg) zeigt die Lage von Düse, Bett und Y-Schiene am Rand. Die ursprüngliche STEP-Datei und die davon abgeleiteten CAD-Dateien und Bilder werden wegen der Lizenz CC BY-NC 4.0 separat gehalten. Der verlinkte Bericht enthält Quelle, Messvorbehalte und den Wiederaufbau.
 
@@ -24,7 +28,7 @@ Die lokale Variante 04b unter `lokal/420/` kombiniert den Max/Plus-Referenzkopf 
 - Das 430-mm-Bett hat mittig **7 mm bis zum jeweiligen Z-Wagen**. Bei den angenommenen Pfosten bleiben nur 4 mm. Die drei Spindeln stehen außerhalb des Bettumrisses und jeweils versetzt zum Wagen.
 - Bei beispielhaft 697 mm zwischen den Strebenaugen liegt der untere Anschlusspunkt etwa 321 mm ab der Gehäusefront. Für die endgültige Position fehlen die tatsächlichen Lochmittenabstände und die nutzbaren Nutlängen.
 - In der gezeigten Lage haben die 93 modellierten Körper keine Volumenüberschneidung. Die angenommene Kopfhülle stößt bei X = ±210 mm an den Rahmen. Variante 04b löst diesen Konflikt im Modell mit einer erhöhten Brücke.
-- **Keine Fertigungsfreigabe.** Die Konsolen zeigen Platzbedarf und Auflageorte. Befestigungen, belastbare Gelenke, Wärmeausdehnung, tatsächliche Kopfgeometrie, Riemenführung, Kabel und Elektrik sind noch auszulegen. Die [vier ASA-Proben](druck/README.md) dienen nur unbelasteten Tests. Die [Bestellliste](docs/bestellungen.md) enthält den Abgleich von Riemen, Rollen und Sonde.
+- **Keine Fertigungsfreigabe.** Die Konsolen zeigen Platzbedarf und Auflageorte. Befestigungen, belastbare Gelenke, Wärmeausdehnung, tatsächliche Kopfgeometrie, Riemenführung, Kabel und Elektrik sind noch auszulegen. Die [sechs ASA-Proben](druck/README.md) dienen nur unbelasteten Tests. Die [Bestellliste](docs/bestellungen.md) enthält den Abgleich von Riemen, Rollen und Sonde.
 
 ## Modell verwenden
 
