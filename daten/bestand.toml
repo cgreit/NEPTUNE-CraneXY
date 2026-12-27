@@ -1,0 +1,147 @@
+# Längen in mm. Nur Erbauerangaben, Beobachtungen und Bestellpositionen.
+# Alle angenommenen CAD-Maße liegen separat in modell.toml.
+
+[projekt]
+basis = "Elegoo Neptune 4 Max"
+ziel_kinematik = "CoreXY"
+vorn = "Hoher schwarzer Bügel"
+hinten = "Niedrige Querstrebe mit LED"
+fertigung = "Creality K2 Plus, ASA, möglichst ohne Stützen"
+
+[rahmen]
+material = "Aluminiumprofile"
+originalsaeulen = 2
+vordere_pfosten = 2
+fotos = [1,2,3,7,9]
+breite_gehaeuse_mm = 520
+tiefe_gehaeuse_mm = 635
+portal_ab_deckel_mm = 812
+hoehe_hinten_h_mm = 677
+bezug_h = "Gehäusedeckel bis Oberkante des Y-Profils"
+lichte_weite_y_profile_mm = [443, 444]
+bezug_oben = "Innenkante zu Innenkante der beiden oberen seitlichen Y-Profile. Unabhängig vom Abstand der Z-Wagen."
+hoehenhinweis = "Der Aufbau ist noch verstellbar. Die Lage der Deckelkante zum vorderen oberen Profil ist nur ungefähr angegeben."
+
+[alte_spindelhalter]
+zweck = "Ehemaliges Spindelgegenlager, hinten an der LED-Seite. Kein Strebenanschluss."
+hoehe_mm = 62
+breite_mm = 40
+tiefe_nach_vorne_mm = 20
+mitte_ab_unterkante_mm = 40
+form = "Nach oben stehendes Winkelblech mit Rückkantung Richtung Front. Kontur und Blechdicke offen."
+
+[streben]
+anzahl = 2
+herkunft = "Originalstreben Neptune 4 Max, lose auf Fotos 1, 2 und 4"
+ziel = "Je Seite außen von hinten oben nahe LED-Leiste nach vorne unten"
+rohrlaenge_mm = 657
+ueberstand_ca_je_ende_mm = 25
+ende = "Eingeschraubtes Auge pro Seite, je eine Durchgangsbohrung"
+# gelenkabstand_links_mm =
+# gelenkabstand_rechts_mm =
+# rohrdurchmesser_mm =
+
+[bett]
+originaltraeger_vorhanden = true
+sichtbare_laufrollen = 6
+fotos = [4,8]
+breite_platte_mm = 430
+tiefe_platte_mm = 430
+schaetzung_kg = 0.4
+schaetzung_hinweis = "Ungewogen, Umfang unklar. Nicht zur Dimensionierung übernehmen."
+# masse_mit_traeger_kg =
+
+[z_achse]
+bewegte_baugruppe = "Bett"
+antriebe_geplant = 3
+lichte_weite_wagen_mm = 444
+lichte_tiefe_wagen_mm = 297
+bezug = "In X Innenkante zu Innenkante, in Y freier Abstand zum vorderen rechten Wagen. Keine Mittenmaße."
+unabhaengig = true
+orte = ["Originalsäule links", "Originalsäule rechts", "vorne rechts"]
+quelle = "Bestätigung im Chat, Fotos 1 bis 5"
+
+[[linearschienen]]
+achse = "Z"
+anzahl = 3
+laenge_mm = 600
+nennmass_quelle = "Erbauer, früherer Chat"
+breite_ca_mm = 15
+hoehe_ca_mm = 16
+wagen_breite_beispiel_mm = 34
+wagen_laenge_beispiel_mm = 58
+schrauben_innen_seitenwagen_mm = 455
+schrauben_aussen_seitenwagen_mm = 505
+messbezug_schrauben = "Messung über beide Wagen. Schraubenmitten oder -kanten noch offen."
+hinweis = "Foto 5 zeigt eine ähnliche Markierung wie Foto 6. Alle drei Wagen noch einzeln prüfen."
+
+[[linearschienen]]
+achse = "X"
+anzahl = 1
+wagen_markierung = "HGH15CA"
+quelle = "Foto 6, lesbar. Keine Bestätigung des Herstellers."
+# laenge_mm =
+
+[[linearschienen]]
+achse = "Y"
+anzahl = 2
+quelle = "Fotos 1, 2, 3 und 6, je ein Wagen erkennbar"
+# laenge_mm =
+
+[[linearschienen]]
+achse = "Zuordnung offen"
+anzahl_bestellt = 1
+typ_laut_bestellung = "MGN12H"
+laenge_mm = 350
+quelle = "Bestellung A, Pos. 12. Separat von den sechs fotografierten Führungen erfasst."
+
+[[spindeln]]
+vorhanden = true
+quelle = "Erbauer, vier gleiche Nennlängen, weitere lose Teile auf Foto 4 nicht zugeordnet"
+anzahl_lange = 4
+laenge_mm = 600
+typ = "T8"
+durchmesser_mm = 8
+einsatz = "Drei Z-Antriebe und eine Reserve. Standardführungen laut Erbauer, Mutter und Lagerung prüfen."
+# vorschub_pro_umdrehung_mm =
+
+[motoren]
+bauform = "NEMA 17"
+quelle = "Erbauer und Foto 10. Nummern von links nach rechts pro Reihe."
+anzahl_foto = 10
+gruppen = ["42-34", "42-40"]
+ausgeschlossen = ["M10, ganz dicker Motor"]
+vorne = ["M1 freie Welle", "M2 Riemenscheibe", "M3 Riemenscheibe", "M4 freie Welle", "M5 Messingritzel"]
+hinten = ["M6 Messingritzel", "M7 Messingritzel", "M8 Winkel und freie Welle", "M9 Winkel und freie Welle", "M10 große Riemenscheibe"]
+# Typ, Wellen, Strom und Drehzahlkennlinie je Gruppe nachtragen.
+
+[[zusatzprofile]]
+anzahl = 4
+laenge_mm = 400
+querschnitt_mm = [20,20]
+typ = "2020 V-Slot"
+quelle = "Erbauer und Bestellung A, Pos. 15"
+moeglicher_einsatz = "Bettträger"
+
+[druckkopf]
+vorgesehen = "Originaler Druckkopf des Neptune 4 Max an wechselbarer Adapterplatte"
+foto_vorhanden = false
+ausfuehrung = "Breites Flachbandkabel laut Erbauer"
+referenz_modell = "Printables 783265, N4 Max and Plus PrintHead v1 von Shadow-_-Dancer nach OrzOrzOrz (CC BY-NC 4.0)"
+einzige_sonde = "Eddy Coil, Originalsensor nicht eingeplant"
+toolboard_vorhanden = false
+sensor_bestellt = "Ausi Eddy Coil V1.0, I²C laut Bestellung B"
+
+[steuerung]
+host = "BTT Pi V1.2"
+bezeichnung_laut_erbauer = "BTT Octo"
+# modell =
+# revision =
+# treiber =
+
+[[netzteile]]
+beschreibung = "Zusätzlich beschafftes Netzteil"
+ausgangsspannung_v = 24
+# modell =
+# nennstrom_a =
+# nennleistung_w =

@@ -1,0 +1,24 @@
+# Alle Zahlen hier sind Beispieldaten, keine Messwerte am Drucker.
+# Bezug ist die BETTMITTE. +X nach rechts, +Y nach hinten zur LED.
+# Reihenfolge der Gelenke immer links, rechts, vorne rechts.
+[beispiele]
+gleiche_tiefe = [[-200, 0], [200, 0], [200, -200]]
+rechts_versetzt = [[-200, 0], [200, 200], [200, -200]]
+
+# Planungsvariante mit drei Auflagen bei (-190,325), (190,325), (165,75) im Gehäuse.
+# Hier relativ zu (0,285). Die eingetragenen Massen sind weiterhin reine Beispieldaten.
+traeger_400 = [[-190, 40], [190, 40], [165, -210]]
+
+[last]
+masse_tragwerk_kg = 7.0
+schwerpunkt_tragwerk_mm = [0, 0]
+masse_druckteil_kg = 1.0
+# Referenz in der Mitte plus Schwerpunktlagen eines außermittigen Druckteils
+druckteil_positionen_mm = [[0, 0], [-170, -170], [-170, 170], [170, 170], [170, -170]]
+
+[antrieb]
+# Direktantrieb, keine Untersetzung. Eta ist nur ein Rechenwert.
+vorschub_mm_pro_u = [2, 4, 8]
+wirkungsgrad = 0.30
+z_tempo_mm_s = 5.0
+vergleichsfaktor = 2.0

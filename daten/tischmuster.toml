@@ -1,0 +1,9 @@
+# Nur für das unbelastete Tischmuster, in mm. Keine Betriebsfreigabe.
+bohrabstand = 26
+durchgang_m4 = 4.6
+durchgang_m3 = 3.5
+sitz_durchmesser = 14.2
+sitz_tiefe = 4.2
+freie_oeffnung = 11.6
+platte_dicke = 8.0
+deckel_dicke = 3.2
