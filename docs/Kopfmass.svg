@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="804" viewBox="0 0 1260 804">
+<title>NEPTUNE-CraneXY – Sechs Kontrollmaße am Flachbandkopf</title>
+<desc>Messhilfe, nicht maßstäblich. A ist der seitliche Schraubenabstand, B der Abstand an der Zugentlastung, C die Höhe der oberen Schrauben über der einzelnen hinteren Schraube. D ist der Höhenversatz zwischen oberer und äußerer Reihe. E und F bestimmen Vorbau und Höhe der Düse.</desc>
+<defs>
+<style>
+text{font-family:"DejaVu Sans",sans-serif;fill:#173847;font-size:19px}
+.k{font-size:15px;letter-spacing:1.55px;fill:#33626a;font-weight:bold}
+.head{font-size:35px;font-weight:bold}.b{font-size:22px;font-weight:bold}
+.m{stroke:#00766a;stroke-width:2;fill:none;marker-start:url(#a);marker-end:url(#a)}
+.g{stroke:#668793;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.c{font-weight:bold;font-size:23px;fill:#006b62;paint-order:stroke;stroke:white;stroke-width:7;stroke-linejoin:round}
+.bore{fill:#fff;stroke:#0b756c;stroke-width:4}
+.low{fill:#b94520}.s{font-size:16px;fill:#47626b}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M10 5 0 1 0 9Z" fill="#00766a"/></marker>
+<g id="hole"><circle class="bore" r="10"/><path d="M-5 0H5 M0 -5V5" stroke="#154859" stroke-width="1.5"/></g>
+</defs>
+<rect width="1260" height="804" fill="#eff5f5"/>
+<text x="36" y="38" class="k">NEPTUNE-CraneXY   /   FLACHBANDKOPF</text>
+<text x="1224" y="38" text-anchor="end" class="k">MASSE IN MM   /   KEINE BOHRSCHABLONE</text>
+<text x="34" y="88" class="head">Sechs Maße für die Wechselplatte</text>
+<rect x="34" y="116" width="592" height="564" rx="14" fill="#fff"/><rect x="642" y="116" width="584" height="564" rx="14" fill="#fff"/>
+<text x="62" y="158" class="b">Rückansicht</text><text x="671" y="158" class="b">Seitenansicht</text>
+<text x="62" y="187" class="s">Nur die fünf Kopfbohrungen der Trägerplatte</text><text x="671" y="187" class="s">Vorne links im Bild, Kopf mit aufgesetzter Haube</text>
+<path d="M130 313H201L239 252H411L449 313H520V383H448L404 451H246L202 383H130Z" fill="#e1edef" stroke="#41616b" stroke-width="2"/>
+<path class="g" d="M84 348H485 M84 284H281M325 252V452 M281 221V284 M369 221V284 M165 348V487 M485 348V487 M369 284H563 M325 417H563"/>
+<use href="#hole" x="281" y="284"/><use href="#hole" x="369" y="284"/><use href="#hole" x="165" y="348"/><use href="#hole" x="485" y="348"/>
+<circle cx="325" cy="417" r="11" stroke="#b94520" stroke-width="4" fill="white"/><circle cx="325" cy="417" r="3" fill="#b94520"/>
+<path class="m" d="M93 284V348"/><text x="93" y="324" class="c" text-anchor="middle">D</text>
+<path class="m" d="M165 476H485"/><text x="325" y="484" class="c" text-anchor="middle">A</text>
+<path class="m" d="M281 229H369"/><text x="325" y="237" class="c" text-anchor="middle">B</text>
+<path class="m" d="M553 284V417"/><text x="553" y="358" class="c" text-anchor="middle">C</text>
+<text x="325" y="324" class="s" text-anchor="middle">Zugentlastung</text>
+<text x="62" y="535"><tspan class="c">A</tspan>   Abstand der beiden äußeren Schrauben</text>
+<text x="62" y="571"><tspan class="c">B</tspan>   Abstand der beiden oberen Schrauben</text>
+<text x="62" y="607"><tspan class="c">C</tspan>   Obere Reihe bis <tspan class="low">Einzelschraube</tspan>, senkrecht</text>
+<text x="62" y="643"><tspan class="c">D</tspan>   Obere bis äußere Reihe, senkrecht</text>
+<path d="M774 281L819 231H1011V402H934L909 421H799L774 388Z" fill="#e1edef" stroke="#41616b" stroke-width="2"/>
+<path d="M833 231L839 219H875V231" fill="#41616b"/>
+<path d="M861 421H895V438L881 460H875L861 438Z" fill="#edb053" stroke="#965b22" stroke-width="2"/>
+<rect x="1011" y="239" width="20" height="177" fill="#304e5d"/>
+<path d="M985 377H1051V392H985Z" fill="#e77141"/>
+<path d="M1011 211V497" stroke="#00766a" stroke-dasharray="6 4" stroke-width="2"/>
+<path class="g" d="M878 416V498M878 460H1155M1011 384.5H1155"/>
+<text x="929" y="270" text-anchor="middle" class="s">Anlagefläche</text>
+<path d="M952 282H1011" stroke="#00766a" stroke-width="2"/><circle fill="#00766a" cx="1011" cy="282" r="4"/>
+<text x="895" y="339" text-anchor="middle" class="s">Kopf mit Haube</text>
+<text x="1055" y="276" class="s">Trägerplatte</text>
+<path d="M1031 290H1100" stroke="#41616b" stroke-width="1.5"/>
+<text x="1055" y="373" class="s low">Schraube</text>
+<path class="m" d="M878 486H1011"/><text x="944" y="494" class="c" text-anchor="middle">E</text>
+<path class="m" d="M1138 384.5V460"/><text x="1138" y="431" class="c" text-anchor="middle">F</text>
+<text x="671" y="535"><tspan class="c">E</tspan>   Anlagefläche bis Düsenachse, waagerecht</text>
+<text x="671" y="571"><tspan class="c">F</tspan>   Mitte der <tspan class="low">Einzelschraube</tspan> bis Düsenspitze,</text>
+<text x="707" y="600">senkrecht</text>
+<text x="36" y="726" class="b">A ____     B ____     C ____     D ____     E ____     F ____</text>
+<text x="36" y="766" class="s">Lochabstände von Mitte zu Mitte messen. Bei zwei gleich großen Löchern gilt auch Außenmaß minus Lochdurchmesser. Skizze ohne Maßstab.</text>
+</svg>
