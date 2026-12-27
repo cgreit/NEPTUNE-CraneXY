@@ -1,0 +1,18 @@
+# Private Originale und persönliche Unterlagen
+/lokal/
+/Bestelldetails*.html
+/Bestelldetails*_files/
+/Bestelldetails*_Dateien/
+
+# Automatische FreeCAD-Sicherungen und Sperrdateien
+*.FCStd[0-9]*
+*.FCStd.bak
+*.FCBak
+*.FCStd.lock
+*.FCStd~
+
+# Lokale Entwicklungsumgebung
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
