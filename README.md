@@ -1,0 +1,49 @@
+# NEPTUNE-CraneXY
+
+CoreXY-Umbau eines ELEGOO Neptune 4 Max mit drei unabhängigen Z-Antrieben, einem wechselbaren Flachbanddruckkopf und Klipper. Ziel ist eine Druckfläche von 420 × 420 mm auf dem vorhandenen Bett.
+
+Der Fahrweg wurde im CAD geprüft. Die Halter am realen Druckkopf sind noch zu vermessen. [Messskizze und Abgleich der fünf Befestigungspunkte](docs/kopf.md) · [Druckbare Passproben](druck/README.md)
+
+**Aktueller Stand · [420 × 420 mit importiertem Flachbandkopf](docs/flaeche.md)**
+
+Die lokale Variante 04b unter `lokal/420/` kombiniert den Max/Plus-Referenzkopf mit einer erhöhten Brücke. Bei 443 und 444 mm zwischen den oberen Profilen erreicht der Kopf im Modell jeweils alle neun geprüften Düsenpositionen. Die [bemaßte Vorderansicht](docs/bilder/Rand420.svg) zeigt die Lage von Düse, Bett und Y-Schiene am Rand. Die ursprüngliche STEP-Datei und die davon abgeleiteten CAD-Dateien und Bilder werden wegen der Lizenz CC BY-NC 4.0 separat gehalten. Der verlinkte Bericht enthält Quelle, Messvorbehalte und den Wiederaufbau.
+
+## Vergleichsbasis aus der früheren Einbaustudie
+
+**Entwurf 02 · teilvermessener Rahmen.** Der hohe schwarze Bügel steht vorn, die niedrige LED-Leiste hinten. Der Entwurf nutzt drei einzeln angetriebene T8-Spindeln, die vier ungekürzten 400-mm-Profile, den serienmäßigen Kopf und ausschließlich die zusätzlich bestellte Eddy Coil als Sonde.
+
+| [Bestand in FreeCAD](cad/01_Fotobestand.FCStd) | [Einbaustudie in FreeCAD](cad/02_Strebenstudie.FCStd) |
+| --- | --- |
+| ![Rahmen mit altem Spindelgegenlager](docs/bilder/01_Fotobestand.png) | ![Einbaustudie mit Außenstreben, bewegtem Bett und Kopf](docs/bilder/02_Strebenstudie.png) |
+| Originalsäulen, vorderes Portal, Führungen und hintere Spindelhalter | Außenstreben mit separater Aufnahme, 2020-Träger, drei Z-Antriebe und wechselbare Kopfplatte |
+
+[STEP für andere CAD-Systeme](cad/02_Strebenstudie.step) · [Bemaßte Ansichten](docs/bilder/Messpunkte.svg) · [Messstand und nächste Messungen](docs/aufnahme.md) · [Berechnungen und Prüfungen](docs/konstruktion.md)
+
+## Was der Entwurf zeigt
+
+- Das 430-mm-Bett hat mittig **7 mm bis zum jeweiligen Z-Wagen**. Bei den angenommenen Pfosten bleiben nur 4 mm. Die drei Spindeln stehen außerhalb des Bettumrisses und jeweils versetzt zum Wagen.
+- Bei beispielhaft 697 mm zwischen den Strebenaugen liegt der untere Anschlusspunkt etwa 321 mm ab der Gehäusefront. Für die endgültige Position fehlen die tatsächlichen Lochmittenabstände und die nutzbaren Nutlängen.
+- In der gezeigten Lage haben die 93 modellierten Körper keine Volumenüberschneidung. Die angenommene Kopfhülle stößt bei X = ±210 mm an den Rahmen. Variante 04b löst diesen Konflikt im Modell mit einer erhöhten Brücke.
+- **Keine Fertigungsfreigabe.** Die Konsolen zeigen Platzbedarf und Auflageorte. Befestigungen, belastbare Gelenke, Wärmeausdehnung, tatsächliche Kopfgeometrie, Riemenführung, Kabel und Elektrik sind noch auszulegen. Die [vier ASA-Proben](druck/README.md) dienen nur unbelasteten Tests. Die [Bestellliste](docs/bestellungen.md) enthält den Abgleich von Riemen, Rollen und Sonde.
+
+## Modell verwenden
+
+Beide FreeCAD-Dokumente enthalten die Tabelle **00 Maße und Annahmen**. Grün steht für Eingaben des Erbauers, Gelb für vorläufige Werte und Blau für Formeln. Das ehemalige Gegenlager ist im Abschnitt „Y-Träger“ enthalten. Seine vier Messwerte stehen in [bestand.toml](daten/bestand.toml). Für die Strebe in der Studie zuerst den Wert „Stab“ auf die Länge zwischen den Bohrungsmitten setzen. „Absenkung“ ist der Abstand der **neuen** Aufnahme unter der Y-Profiloberkante. „UntenY“ berechnet die Position ab Gehäusefront. Der Stab muss länger sein als die Höhendifferenz der beiden Augen.
+
+Die Konsolenkonturen und die Winkelbleche sind vereinfachte, feste Formen. Sie laufen mit ihren jeweiligen Bezugspunkten mit. Bei geänderten Achsabständen müssen Konturen, Auflagen und Wangen neu abgestimmt werden. Die [Skizze](docs/bilder/Messpunkte.svg) zeigt den Stand 02 und wird separat gepflegt. Geänderte Tabellenwerte in FreeCAD werden nicht automatisch in die TOML-Dateien zurückgeschrieben. Ein Neuaufbau ersetzt die generierten CAD-Dateien. Eigene Varianten unter anderem Namen speichern.
+
+## Reproduzieren und prüfen
+
+Eingaben für [Bestand](daten/bestand.toml), [CAD](daten/modell.toml), [Lastbeispiele](daten/rechenbeispiel.toml) und [Tischmuster](daten/tischmuster.toml) sind getrennt. Getestet unter Linux mit Python 3.14 und FreeCAD 26.3. Das FreeCAD-Modul muss zur Python-Version passen.
+
+~~~bash
+python3 werkzeuge/z_last.py
+export FREECAD_LIB=/usr/lib/freecad/lib
+PYTHONPATH="$FREECAD_LIB" python3 werkzeuge/passproben.py
+PYTHONPATH="$FREECAD_LIB" python3 werkzeuge/tischmuster.py
+CAD_VORSCHAU=1 bash werkzeuge/modell_bauen.sh
+PYTHONPATH="$FREECAD_LIB" python3 werkzeuge/bauraum.py
+blender -b --factory-startup -P werkzeuge/vorschau.py -- --nur-rahmen
+~~~
+
+Die Originalfotos, fremde Referenzteile und Arbeitsdateien unter lokal/ sowie die gespeicherten Bestellseiten mit ihren Ressourcen sind per .gitignore ausgeschlossen. Ein vollständiges ZIP des Arbeitsordners würde private Daten enthalten. Für die Weitergabe nur die bereinigten Projektdateien verwenden.
