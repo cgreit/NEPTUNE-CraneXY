@@ -1,0 +1,32 @@
+# Konzept 05. Alle Werte in mm. Ursprung Düsenspitze, +Y zur LED.
+# Zwei Raster getrennt halten. Die erste Angabe war nur „ca. 27“.
+[wagen]
+raster_mm = [26.0, 27.0]
+mitte_z = 35.0
+anlage_y = 42.0
+
+[kassette]
+# B aus PCB-Ausschnitten des Community-Modells. F aus Höhe der beiden
+# Nachbarschrauben geschätzt. Die einzelne Gewindeachse fehlt im STEP.
+b = 15.0
+c = 25.5
+f = 48.5
+anlage_y = 16.0
+dicke = 4.0
+
+[sonde]
+# Nur Maßreferenz BTT. Ausi inkl. Anschluss und tatsächlicher Spulenlage prüfen.
+x = -25.0
+ruecken_y = 31.0
+unterkante = 2.5
+breite = 18.1
+tiefe = 15.3
+fuss = 18.3
+hoehe = 33.79
+bohrabstand = 10.5
+von_oben = 10.9
+spulenabstand = 11.33
+
+[luft]
+unterkante = 1.8
+wand = 1.4

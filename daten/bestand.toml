@@ -79,6 +79,8 @@ hinweis = "Foto 5 zeigt eine ähnliche Markierung wie Foto 6. Alle drei Wagen no
 achse = "X"
 anzahl = 1
 wagen_markierung = "HGH15CA"
+lochraster_ca_mm = [27,27]
+raster_hinweis = "Grobe Angabe zum Schlitten. Zuordnung zum X-Wagen für den Entwurf angenommen. X und Z getrennt prüfen."
 quelle = "Foto 6, lesbar. Keine Bestätigung des Herstellers."
 # laenge_mm =
 
@@ -124,8 +126,10 @@ quelle = "Erbauer und Bestellung A, Pos. 15"
 moeglicher_einsatz = "Bettträger"
 
 [druckkopf]
-vorgesehen = "Originaler Druckkopf des Neptune 4 Max an wechselbarer Adapterplatte"
-foto_vorhanden = false
+vorgesehen = "Neuer Träger, Originalförderer und Platine des Neptune 4 Max, vorhandenes Micro-Swiss-Teil noch zu identifizieren"
+foto_vorhanden = true
+kopf_fotos_serie_2 = [1,2,3,4,5,6]
+foto_bezug = "Serienkopf ohne vollständige Haube, ohne Maßstab. Drei rückseitige Messingbuchsen und seitliche Gebläse sichtbar."
 ausfuehrung = "Breites Flachbandkabel laut Erbauer"
 referenz_modell = "Printables 783265, N4 Max and Plus PrintHead v1 von Shadow-_-Dancer nach OrzOrzOrz (CC BY-NC 4.0)"
 einzige_sonde = "Eddy Coil, Originalsensor nicht eingeplant"
