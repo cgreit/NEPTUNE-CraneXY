@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="814" viewBox="0 0 1440 814">
+ <title>Neptune 4 Max – rechte Druckfeldkante bei 443 mm Profilabstand</title>
+ <desc>Vorderansicht des rechten Randes bei erster Bettberührung. Die Düse steht 5 mm vor dem Bettrand. Von dort bis zur Innenkante des Profils sind es weitere 6,5 mm. Die Düsenspitze ist im Entwurf 8 mm höher als die Y-Schiene.</desc>
+ <defs>
+  <style>
+    text{font-family:"DejaVu Sans",sans-serif;font-size:20px;fill:#173847}
+    .title{font-weight:bold;font-size:39px;letter-spacing:-.7px}
+    .key{font-size:16px;letter-spacing:1.55px;fill:#346567;font-weight:bold}
+    .head{font-size:24px;font-weight:bold}.small{font-size:17px;fill:#526975}
+    .measure{font-weight:bold;fill:#006960;font-size:22px}
+    .goal{fill:#ae4215;font-weight:bold;font-size:22px}
+    .ref{stroke:#668793;stroke-width:1.5;stroke-dasharray:6 5;fill:none}
+    .lead{fill:none;stroke:#668793;stroke-width:1.5}
+    .dim{fill:none;stroke:#00796d;stroke-width:2;marker-start:url(#a);marker-end:url(#a)}
+    .height{fill:none;stroke:#b94d1f;stroke-width:2;marker-start:url(#b);marker-end:url(#b)}
+    .line{stroke:#d7e4e6;stroke-width:2}
+  </style>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M10 5 0 1 0 9Z" fill="#00796d"/></marker>
+  <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M10 5 0 1 0 9Z" fill="#b94d1f"/></marker>
+ </defs>
+ <rect width="1440" height="814" fill="#eff5f5"/>
+ <text class="key" x="48" y="46">NEPTUNE 4 MAX / COREXY</text>
+ <text class="key" x="1391" y="46" text-anchor="end">EINBAUSTUDIE 04b</text>
+ <text class="title" x="46" y="103">So erreicht die Düse den rechten Rand</text>
+ <text x="1391" y="101" text-anchor="end" class="small">Vorderansicht   ·   Maße in mm</text>
+ <rect x="44" y="137" width="1352" height="611" rx="14" fill="#fff"/>
+ <path d="M903 167V715" class="line"/>
+ <text x="78" y="185" class="key">DETAIL   /   443 MM LICHTE WEITE</text>
+ <!-- Schnitt in der Düsenebene. 9 Einheiten pro mm. X=210 liegt bei 315, Z=700 bei 330. -->
+ <path d="M86 330H360V402H86L92 384L80 366L92 348Z" fill="#526c7e"/>
+ <path d="M86 330H315" stroke="#009f89" stroke-width="6"/>
+ <text x="114" y="375" style="fill:white;font-weight:bold">Bettplatte</text>
+ <path d="M283 222H347V258L337 269V294L318 330H312L293 294V269L283 258Z" fill="#e69c40" stroke="#8e591e" stroke-width="2"/>
+ <path d="M293 269H337M293 294H337" stroke="#aa671a" stroke-width="2"/>
+ <text x="86" y="245" class="head">Düse</text>
+ <text x="86" y="272" class="small">bei X = +210</text>
+ <path d="M219 252H282" class="lead"/>
+ <path d="M315 330H847 M531 402H847" class="ref"/>
+ <path d="M418.5 537H778.5V717H418.5Z" fill="#274653"/>
+ <path d="M531 402H666V537H531Z" fill="#b5c8cf" stroke="#668793" stroke-width="1.5"/>
+ <text x="598.5" y="465" text-anchor="middle" style="font-size:18px;font-weight:bold">Y-Schiene</text>
+ <text x="598.5" y="491" text-anchor="middle" class="small">15 hoch*</text>
+ <text x="598.5" y="620" text-anchor="middle" style="font-weight:bold;fill:#fff;font-size:23px">Y-Profil</text>
+ <text x="598.5" y="655" text-anchor="middle" style="fill:#c8e0e2">40 × 20*</text>
+ <path class="height" d="M758 330V402"/>
+ <text x="780" y="362" class="goal">8</text>
+ <text x="780" y="387" class="small">Ziel</text>
+ <path class="lead" d="M315 410V654 M360 406V564 M418.5 450V537"/>
+ <path class="dim" d="M315 451H360"/><path class="dim" d="M360 515H418.5"/><path class="dim" d="M315 638H418.5"/>
+ <text x="288" y="459" text-anchor="end" class="measure">5</text>
+ <text x="288" y="485" text-anchor="end" class="small">Rand auf dem Bett</text>
+ <text x="288" y="524" text-anchor="end" class="measure">6,5</text>
+ <text x="288" y="550" text-anchor="end" class="small">Bett bis Profil in X</text>
+ <text x="288" y="646" text-anchor="end" class="measure">11,5</text>
+ <text x="288" y="673" text-anchor="end" class="small">Düsenachse bis Profil in X</text>
+ <text x="599" y="227" class="small" text-anchor="middle">Höhe der Düsenspitze und</text>
+ <text x="599" y="252" class="small" text-anchor="middle">Bettoberfläche bei Berührung</text>
+ <path d="M599 266V330" class="lead"/><circle cx="599" cy="330" r="4" fill="#668793"/>
+ <text x="942" y="185" class="key">BEIDE MESSWERTE</text>
+ <text x="942" y="232">Innenweite oben</text><text x="1233" y="232" class="measure" text-anchor="end">443</text><text x="1350" y="232" class="measure" text-anchor="end">444</text>
+ <path d="M942 250H1350 M942 307H1350 M942 364H1350 M942 421H1350" class="line"/>
+ <text x="942" y="287">Bett bis Profil</text><text x="1233" y="287" text-anchor="end">6,5</text><text x="1350" y="287" text-anchor="end">7</text>
+ <text x="942" y="344">Düsenachse bis Profil</text><text x="1233" y="344" text-anchor="end">11,5</text><text x="1350" y="344" text-anchor="end">12</text>
+ <text x="942" y="401">Rand auf dem Bett</text><text x="1233" y="401" text-anchor="end">5</text><text x="1350" y="401" text-anchor="end">5</text>
+ <text x="942" y="457" class="small">Je Seite bei mittiger Lage und parallelen</text>
+ <text x="942" y="482" class="small">Profilen. Die Werte gelten in X.</text>
+ <text x="942" y="541" class="head">Höhe am Rahmen prüfen</text>
+ <text x="942" y="582">Die Oberkante der Y-Schiene ist</text>
+ <text x="942" y="612">der Bezug. Im Entwurf liegt die</text>
+ <text x="942" y="642">Düsenspitze 8 mm darüber.</text>
+ <text x="942" y="685" class="small">Haube und Kabel am echten Kopf prüfen.</text>
+ <text x="942" y="710" class="small">Der Y-Wagen liegt hinter dieser Ebene.</text>
+ <text x="48" y="789" class="small">* Angenommene Querschnitte. Düse schematisch. Das Modell zeigt die Einbaulage ohne Lüfterhaube, Riemen und Kabel.</text>
+</svg>
