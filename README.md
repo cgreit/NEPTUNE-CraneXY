@@ -2,6 +2,12 @@
 
 CoreXY-Umbau eines ELEGOO Neptune 4 Max mit drei unabhängigen Z-Antrieben, einem wechselbaren Flachbanddruckkopf und Klipper. Ziel ist eine Druckfläche von 420 × 420 mm auf dem vorhandenen Bett.
 
+## 07 · X- und Y-Halter mit zwei Riemenebenen
+
+**[Zuerst die beiden Y-Sättel für 26 mm drucken](druck/07/Platten/00_Saettel_26.3mf)** · [Platten und Stückliste](druck/07/README.md) · [Alle 3MF](druck/07/Platten) · [Riemenplan](druck/07/Riemenplan.svg)
+
+Die Lehre ohne Kerben passt an X und beiden Y-Wagen. Der neue Entwurf nutzt das 540-mm-Querprofil mit 600-mm-Schiene, zwei Motoren vorn außen und vier Rollen pro Riemen. Für die 9-mm-Riemen sind sechs gelagerte Zahnrollen und zwei gelagerte glatte Rollen vorgesehen. Bei Montage in der äußeren Y-Nut brauchen die alten Spindelwinkel mit ihren kurzen Laschen Platz nach hinten. Erst die Einbaulage prüfen, dann eine der beiden Motorplatten wählen. Alle 07-Teile sind für die kalte Montageprobe vorgesehen.
+
 ## 06 · Montageprobe mit korrigierter Frontschiene
 
 **[Zuerst die acht Maßproben drucken](druck/06/Platten/00_Zuerst.3mf)** · [Dateiauswahl, Stückliste und Montagereihenfolge](druck/06/README.md) · [Druckplatten](druck/06/Platten) · [Einzelteile für Z](druck/06/Z) · [Einzelteile für den Kopf](druck/06/Kopf)
