@@ -74,14 +74,15 @@ wagen_laenge_beispiel_mm = 58
 schrauben_innen_seitenwagen_mm = 455
 schrauben_aussen_seitenwagen_mm = 505
 messbezug_schrauben = "Messung über beide Wagen. Schraubenmitten oder -kanten noch offen."
-hinweis = "Foto 5 zeigt eine ähnliche Markierung wie Foto 6. Alle drei Wagen noch einzeln prüfen."
+lochraster_ca_mm = [26,26]
+raster_hinweis = "Lehre ohne Kerben an allen drei Z-Wagen bestätigt. Gewinde und nutzbare Einschraubtiefe separat prüfen."
 
 [[linearschienen]]
 achse = "X"
 anzahl = 1
 wagen_markierung = "HGH15CA"
 lochraster_ca_mm = [26,26]
-raster_hinweis = "Lehre ohne Kerben an X und beiden Y-Wagen bestätigt. Keine Aussage über Z."
+raster_hinweis = "Lehre ohne Kerben an X und beiden Y-Wagen bestätigt."
 querprofil_mm = 540
 laenge_mm = 600
 quelle = "Foto 6, lesbar. Keine Bestätigung des Herstellers."
