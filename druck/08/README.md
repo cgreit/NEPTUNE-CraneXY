@@ -23,7 +23,7 @@ Die beiden **XY-Motorwinkel mit ihren vier Beilagen** werden nach der oberen Wei
 
 | Am Aufbau messen | Annahme der Platte A und des Z-Anteils von B |
 |---|---|
-| Alle drei Z-Wagen | Vier M4 bei 26 × 26 mm mit der Lehre ohne Kerben, 28 mm von Profilfläche bis Wagenanlage. Schiene seitlich mittig, vorn 20 mm von der rechten Außenkante. Die Bestätigung für X/Y gilt nur für X/Y. |
+| Alle drei Z-Wagen | **26 × 26 mm an allen drei Wagen bestätigt** (Lehre ohne Kerben). M4-Gewinde, Einschraubtiefe und 28 mm von Profilfläche bis Wagenanlage prüfen. Schiene seitlich mittig, vorn 20 mm von der rechten Außenkante. |
 | Beide Originalsäulen | 40 breit, 20 tief. Auf beiden schmalen Flächen eine freie Nut, Mitte jeweils 10 mm von vorn. Gabelweite 40,4 mm. Montagefläche bis mindestens 45 mm über dem Deckel frei. |
 | Pfosten vorn rechts | 40 breit, 20 tief. Vorne zwei zugängliche Nuten, 10 und 30 mm von rechts. Der Halter ragt 9 mm vor, dazu kommen Schraubenköpfe und Werkzeug. Wagen zeigt nach hinten zur LED. |
 | Jede T8-Mutter | Vier Bohrungen auf Lochkreis 16 mm, gegenüberliegende Mitten 16 mm. Flansch Ø 22 × 4 und Hals Ø 10 × 11. Hals nach unten. Die flache Lehre prüft nur das Bohrbild. |
