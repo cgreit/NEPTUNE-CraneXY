@@ -1,5 +1,7 @@
 # NEPTUNE-CraneXY 06 · Druck und Montage
 
+**Mit den [Profilhaltern aus 08](../08/README.md)** entfallen die alten Motorfüße und die gemischten Z-Platten 01 und 02. Die passenden Wagenkonsolen und Ringe sind in 08 enthalten. Vorhandene Lehren weiterverwenden.
+
 **[00_Zuerst.3mf](Platten/00_Zuerst.3mf) einmal drucken.** Die acht kleinen Lehren brauchen zusammen etwa 26 g ASA und 1 h 20 min im Testprofil. Danach jeweils nur die passende Ausführung aus den Gruppen 01 bis 05 drucken. Wer morgen wenig Zeit hat, prüft zuerst die Front oder baut den viel kleineren Kopf am Tisch auf. Alle sechs gewählten Platten zusammen brauchen auf einem Drucker voraussichtlich gut 20 Stunden.
 
 **Nur kalte, unbelastete Passproben.** Vor dem Arbeiten Netzstecker ziehen, abkühlen lassen und Bett samt Träger unabhängig und kippsicher abstützen. Die Druckteile dürfen noch keine Bettlast tragen. Keine Löcher ins Gehäuse bohren, keine Achsen bestromen, keine Referenzfahrt und keine Heizung. Ein erfolgreiches Slicing belegt weder Maßhaltigkeit noch Tragfähigkeit.
