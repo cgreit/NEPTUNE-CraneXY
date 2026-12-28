@@ -1,6 +1,6 @@
 # Einbaustudie 02 – Befestigungen, Fahrwege und Antrieb
 
-Die folgende Dokumentation gehört zu Entwurf 02. Die neuere [420er Variante mit importiertem Druckkopf](flaeche.md) enthält den aktuellen Fahrwegtest.
+**Frühere Studie 02 mit korrigierter Schienenrichtung.** Die druckbaren Konsolen und die aktuellen Auflageorte stehen in [Montage 06](../druck/06/README.md). Die Draufsicht in der Messskizze zeigt bereits die Auflageorte aus 06.
 
 [Messstand und Bezugskanten](aufnahme.md) · [FreeCAD](../cad/02_Strebenstudie.FCStd) · [STEP](../cad/02_Strebenstudie.step)
 
@@ -41,9 +41,9 @@ Die Platte reicht von Y = 70 bis 500 und von X = −215 bis +215. Der Wechsel de
 
 | Station | T8-Achse X / Y | Auflage X / Y | Freiraum Platte zur Spindel / Mutter |
 | --- | ---: | ---: | ---: |
-| Links | −238 / 295 | −190 / 325 | 19 / 12 mm |
-| Rechts | +238 / 295 | +190 / 325 | 19 / 12 mm |
-| Vorn rechts | +162 / 31 | +165 / 75 | 35 / 28 mm |
+| Links | −238 / 315 | −190 / 345 | 19 / 12 mm |
+| Rechts | +238 / 315 | +190 / 345 | 19 / 12 mm |
+| Vorn rechts | +178 / 30 | +166 / 75 | 36 / 29 mm |
 
 Alle drei Stationen sind Vorschläge. Der Flansch ist mit Ø 22 angesetzt. Zu den seitlichen Wagen bleiben je 7 mm, zur angenommenen 40 mm breiten Originalsäule an der engsten Stelle **nur 4 mm**. Die Seitenmotoren haben außen gerade 1 mm nominellen Rand auf dem Deckel. Für Halter, Kabelführung und Befestigung in tragenden Profilen ist dort noch kein Freiraum belegt. Ein Ausweichen nach innen, eine andere Unterkonstruktion oder ein versetzter Antrieb kann erforderlich sein.
 
@@ -51,7 +51,7 @@ Die Motorhüllen stehen auf Z = 0 und enden bei 34. Die schematische Kupplung re
 
 ### Wie sich die Last verteilt
 
-Die drei gelben Auflageorte auf den blauen Konsolen sind getrennt von den Spindelachsen und Wagen. Sie stehen für spätere Gelenke. In der abgebildeten Lage ergeben drei ideal gelenkige, momentfreie Stützen bei mittigem Schwerpunkt **48,9 % links, 35,1 % rechts und 16,0 % vorn rechts**. Wandert der gemeinsame Schwerpunkt über Y = 325 nach hinten, müsste der vordere Anschluss Zug aufnehmen. Eine reale Verbindung braucht eine Rückhaltung. Eine steife Dreifachverschraubung kann beim Ausrichten klemmen. Die Gelenke müssen Neigung und Längenausgleich ermöglichen, etwa mit Festpunkt, einachsig nachgiebiger und zweiachsig nachgiebiger Auflage. GE5C allein löst die Wärmedehnung in der Ebene nicht. Die [ASA-Muster](../druck/README.md) dienen der Passprobe.
+Die drei gelben Auflageorte auf den blauen Konsolen sind getrennt von den Spindelachsen und Wagen. Sie stehen für spätere Gelenke. In der abgebildeten Lage ergeben drei ideal gelenkige, momentfreie Stützen bei mittigem Schwerpunkt **48,6 % links, 29,2 % rechts und 22,2 % vorn rechts**. Wandert der gemeinsame Schwerpunkt über Y = 345 nach hinten, müsste der vordere Anschluss Zug aufnehmen. Eine reale Verbindung braucht eine Rückhaltung. Eine steife Dreifachverschraubung kann beim Ausrichten klemmen. Die Gelenke müssen Neigung und Längenausgleich ermöglichen, etwa mit Festpunkt, einachsig nachgiebiger und zweiachsig nachgiebiger Auflage. GE5C allein löst die Wärmedehnung in der Ebene nicht. Die [ASA-Muster](../druck/README.md) dienen der Passprobe.
 
 **400 g sind als bewegte Gesamtmasse sehr unwahrscheinlich.** Ein [Ersatzbett für den Neptune 4 Max](https://botland.store/hot-beds/26907-heating-bed-for-elegoo-neptune-4-max-3d-printers-6932704906897.html) ist mit 430 × 430 × 3 mm angegeben. Eine massive Aluplatte dieser Größe hätte bei einer [Vergleichsdichte von 2,7 g/cm³](https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/germany/extrusion-germany/alloy-data-sheets/hydro-en-aw-6082.pdf#page=2) schon rund 1,50 kg. Die tatsächliche Dicke und Materialverteilung am eigenen Bett sind unbekannt. Für die Auslegung das bewegte System wiegen und die höchste vorgesehene Druckteilmasse ergänzen.
 

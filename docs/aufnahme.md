@@ -1,6 +1,6 @@
 # Messstand am Neptune 4 Max
 
-Die folgende Dokumentation gehört zu Entwurf 02. Die neuere [420er Variante mit importiertem Druckkopf](flaeche.md) enthält den aktuellen Fahrwegtest.
+**Frühere Studie 02 mit korrigierter Schienenrichtung.** Die druckbaren Konsolen und die aktuellen Auflageorte stehen in [Montage 06](../druck/06/README.md). Die Draufsicht in der Messskizze zeigt bereits die Auflageorte aus 06.
 
 ![Seitenansicht und Draufsicht mit bestätigten Abständen und vorläufigen Befestigungspunkten](bilder/Messpunkte.svg)
 
@@ -25,7 +25,7 @@ Alle Längen in mm. Blick vom hohen Bügel zur LED. Die Mitte der vorderen Gehä
 
 Aus 444 freier Weite und 34 Wagenbreite folgen bei zwei gleichen Wagen **478 Achsabstand**. Falls die 455 und 505 jeweils von Schraubenmitte zu Schraubenmitte gemessen wurden, ergeben sich (455 + 505) / 2 = 480 Achsabstand und (505 − 455) / 2 = 25 Querabstand je Wagen. Eine Messung über Schraubenkanten ergibt andere Werte. Die 2 mm Differenz beim Achsabstand sind für fest verschraubte Halter relevant. Die vorhandene [26-mm-Schablone](../druck/README.md) prüft lediglich ein mögliches Lochbild.
 
-Die absoluten Positionen der Pfosten lassen sich aus den beiden freien Abständen alleine nicht bestimmen. Der vordere rechte Wagen reicht im Modell bis Y = 27. Der freie Abstand von 297 legt damit die vordere Kante der seitlichen Wagen im Modell auf Y = 324. Mit dem angenommenen Aufbau von 38 bis zur Säulenmitte folgt Y = 362. Diese drei Y-Koordinaten sind abgeleitete Modellwerte.
+Die absoluten Positionen der Pfosten lassen sich aus den beiden freien Abständen alleine nicht bestimmen. Die vordere rechte Schiene sitzt auf der Rückseite des Pfostens. Der Wagen zeigt zur LED und reicht im Modell bis Y = 20 + 28 = 48. Der freie Abstand von 297 ergibt für die vordere Kante der seitlichen Wagen Y = 345. Mit dem angenommenen Aufbau von 38 bis zur Säulenmitte folgt Y = 383. Diese drei Y-Koordinaten sind abgeleitete Modellwerte.
 
 ## Was als Nächstes viel klärt
 
