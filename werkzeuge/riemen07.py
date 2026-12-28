@@ -48,10 +48,17 @@ def band(x,b,s,f=F):
         teile.append(t)
     return [seite(q,s) for q in teile]
 
-def rolle(x,y,z,r):
+def antrieb(x,y,z,r):
     # Hüllmodell der Lauffläche, ohne Zähne. Flanschabstand 11 mm.
     q=scheibe((r-.65)*2,5.1,14,x,y,z-7)
     for h in (z-7,z+5.5):q=q.fuse(scheibe(15,5.1,1.5,x,y,h))
+    return q.removeSplitter()
+
+def rolle(x,y,z,r):
+    # BZ 3D, Nennhöhe 13, Borde Ø18. Die Zahnung ist als Wirkkontur vereinfacht.
+    q=scheibe(12 if r==S else 2*(r-.65),5.1,13,x,y,z-6.5)
+    for h in (z-6.5,z+5.5):
+        q=q.fuse(scheibe(18,5.1,1,x,y,h))
     return q.removeSplitter()
 
 def aufbau(breite=443,f=F,innen=-10):
@@ -69,7 +76,7 @@ def aufbau(breite=443,f=F,innen=-10):
         yield add('Motor42x40','dunkel',box(M-21,f-21,z-54,42,42,40,2,'Z'))
         yield add('Motorbund','stahl',cyl(M,f,z-14,22,2))
         yield add('Motorwelle','stahl',cyl(M,f,z-12,5,18))
-        yield add('Antrieb20','bronze',rolle(M,f,z,R).fuse(scheibe(15,5.1,5,M,f,z-12)).removeSplitter())
+        yield add('Antrieb20','bronze',antrieb(M,f,z,R).fuse(scheibe(15,5.1,5,M,f,z-12)).removeSplitter())
         for j,(u,v) in enumerate(product((-15.5,15.5),repeat=2)):
             yield add('M3Flansch'+str(j),'stahl',cyl(M+u,f+v,z-8,6.6,2.4))
         for rear,g,tag in [(False,'bruecke','X'),(True,'fest','H')]:
@@ -88,8 +95,8 @@ def aufbau(breite=443,f=F,innen=-10):
                 unten=756
                 for m,(zz,r) in enumerate(rollen):
                     yield add(('Glatt' if r==S else 'Zahn')+tag+str(m),'stahl' if r==S else 'bronze',rolle(x,y,zz,r),g)
-                    yield add('Huelse'+t+str(m),'stahl',scheibe(7,5.1,zz-7-unten,x,y,unten),g)
-                    unten=zz+7
+                    yield add('Huelse'+t+str(m),'stahl',scheibe(7,5.1,zz-6.5-unten,x,y,unten),g)
+                    unten=zz+6.5
                 yield add('Huelse'+t+'oben','stahl',scheibe(7,5.1,802-unten,x,y,unten),g)
         yield add('Traeger','adapter',lage(klemme(),(0,365,0)),'kopf')
         yield add('Backe','luft',lage(backe(),(0,365,0)),'kopf')

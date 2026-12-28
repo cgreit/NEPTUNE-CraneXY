@@ -62,16 +62,16 @@ for j,(letter,c,info) in enumerate([('A',orange,'UNTEN   /   MOTOR RECHTS'),('B'
 rect(34,792,1392,344,'white',18)
 text(62,836,'Rollen und Distanzhülsen',24,ink,700)
 text(1394,836,'Je Achse von der Grundplatte zum Deckel   /   alle Maße in mm',17,muted,400,'end')
-for k,(name,teile) in enumerate([('Heck links + rechts',[(5,'5'),(14,'20T'),(8,'8'),(14,'20T'),(5,'5')]),('Arm links außen  ·  rechts innen',[(5,'5'),(14,'A'),(27,'27')]),('Arm rechts außen  ·  links innen',[(27,'27'),(14,'B'),(5,'5')])]):
+for k,(name,teile) in enumerate([('Heck links + rechts',[(5.5,'5,5'),(13,'20T'),(9,'9'),(13,'20T'),(5.5,'5,5')]),('Arm links außen  ·  rechts innen',[(5.5,'5,5'),(13,'A'),(27.5,'27,5')]),('Arm rechts außen  ·  links innen',[(27.5,'27,5'),(13,'B'),(5.5,'5,5')])]):
     y=870+k*67
     text(63,y+28,name,18,ink,600)
     x=410
     for v,l in teile:
-        color=(orange if x<670 else blau) if v==14 else silber
+        color=(orange if x<670 else blau) if v==13 else silber
         rect(x,y,v*14-4,44,color,6)
-        text(x+v*7-2,y+29,l,18,'white' if v==14 else ink,700,'middle')
+        text(x+v*7-2,y+29,l,18,'white' if v==13 else ink,700,'middle')
         x+=v*14
     text(1080,y+28,['Beide Rollen verzahnt','Links 20T, rechts glatt','Rechts 20T, links glatt'][k],18,ink,500)
-text(62,1102,'46 mm lichte Höhe. Rollen je 14 mm. Nur die Lagerinnenringe abstützen. Die Riemen bleiben auf ihrer Ebene.',18,teal,600)
+text(62,1102,'46 mm lichte Höhe. BZ 3D je 13 mm. Nur die Lagerinnenringe abstützen. Die Riemen bleiben auf ihrer Ebene.',18,teal,600)
 a('</svg>')
 (d/'Riemenplan.svg').write_text('\n'.join(doc))

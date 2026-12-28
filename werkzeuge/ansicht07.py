@@ -48,41 +48,43 @@ sc.camera=cam
 bpy.ops.mesh.primitive_plane_add(size=200, location=(0,0,-.004))
 boden=bpy.context.object
 boden.data.materials.append(mat('papier'))
-teile=[]
-for line in (raw/'teile.txt').read_text().splitlines():
-    i,col,t,name=line.split(' ',3)
-    bpy.ops.wm.stl_import(filepath=str(raw/(i+'.stl')),global_scale=.001)
-    o=bpy.context.object
-    o.data.materials.append(mat(col))
-    o.name=name
-    if not name.startswith('K06Ref'):
-        bevel=o.modifiers.new('Kantenlicht','BEVEL')
-        bevel.width=.00023
-        bevel.segments=3
-        bevel.limit_method='ANGLE'
-    o.modifiers.new('Normalen','WEIGHTED_NORMAL')
-    teile.append((o,t,name))
-def ansicht(fname,pos,pt,scale,w,h):
-    import os
-    if os.getenv("NUR") and fname[3:] not in os.environ["NUR"].split(","):return
-    cam.location=pos
-    ziel(cam,pt)
-    cam.data.ortho_scale=scale
-    sc.render.resolution_x,sc.render.resolution_y=w,h
-    sc.render.filepath=str(folder/(fname+'.png'))
-    bpy.ops.render.render(write_still=True)
-boden.location.z=-.0643
-ansicht('07_Uebersicht',(.515,-1.23,1.90),(0,.31,.554),1.18,1630,1490)
-for o,t,n in teile:
-    o.hide_render = t=='bett' or n.startswith(('Z06','Gehäusehülle','Standfuß','Z-Schiene','Originalsäule','Rohr','Augenschraube','Hohe Säule','Profilfuß','Querprofil vorne'))
-ansicht('07_Oben',(.35,-.65,2.50),(0,.328,.724),.96,1550,1320)
-for o,t,n in teile:
-    o.hide_render = t not in ('arm','bruecke','bandA','bandB','grip') and not n.startswith('Y-Schiene')
-ansicht('07_Arm',(.07,.08,.935),(.257,.352,.754),.208,1420,1120)
-for o,t,n in teile:
-    o.hide_render = t not in ('stat','bandA','bandB') and not n.startswith(('Hohe Säule','Seitenprofil','Y-Schiene'))
-ansicht('07_Motor',(.53,-.115,.99),(.285,.069,.715),.233,1370,1110)
-ansicht('07_Heck',(.46,.382,1.044),(.29,.588,.732),.293,1380,1080)
-for o,t,n in teile:
-    o.hide_render = t not in ('kopf','grip','bandA','bandB')
-ansicht('07_Klemme',(.17,.61,.90),(0,.305,.758),.195,1420,1080)
+
+if __name__=='__main__':
+    teile=[]
+    for line in (raw/'teile.txt').read_text().splitlines():
+        i,col,t,name=line.split(' ',3)
+        bpy.ops.wm.stl_import(filepath=str(raw/(i+'.stl')),global_scale=.001)
+        o=bpy.context.object
+        o.data.materials.append(mat(col))
+        o.name=name
+        if not name.startswith('K06Ref'):
+            bevel=o.modifiers.new('Kantenlicht','BEVEL')
+            bevel.width=.00023
+            bevel.segments=3
+            bevel.limit_method='ANGLE'
+        o.modifiers.new('Normalen','WEIGHTED_NORMAL')
+        teile.append((o,t,name))
+    def ansicht(fname,pos,pt,scale,w,h):
+        import os
+        if os.getenv("NUR") and fname[3:] not in os.environ["NUR"].split(","):return
+        cam.location=pos
+        ziel(cam,pt)
+        cam.data.ortho_scale=scale
+        sc.render.resolution_x,sc.render.resolution_y=w,h
+        sc.render.filepath=str(folder/(fname+'.png'))
+        bpy.ops.render.render(write_still=True)
+    boden.location.z=-.0643
+    ansicht('07_Uebersicht',(.515,-1.23,1.90),(0,.31,.554),1.18,1630,1490)
+    for o,t,n in teile:
+        o.hide_render = t=='bett' or n.startswith(('Z06','Gehäusehülle','Standfuß','Z-Schiene','Originalsäule','Rohr','Augenschraube','Hohe Säule','Profilfuß','Querprofil vorne'))
+    ansicht('07_Oben',(.35,-.65,2.50),(0,.328,.724),.96,1550,1320)
+    for o,t,n in teile:
+        o.hide_render = t not in ('arm','bruecke','bandA','bandB','grip') and not n.startswith('Y-Schiene')
+    ansicht('07_Arm',(.07,.08,.935),(.257,.352,.754),.208,1420,1120)
+    for o,t,n in teile:
+        o.hide_render = t not in ('stat','bandA','bandB') and not n.startswith(('Hohe Säule','Seitenprofil','Y-Schiene'))
+    ansicht('07_Motor',(.53,-.115,.99),(.285,.069,.715),.233,1370,1110)
+    ansicht('07_Heck',(.46,.382,1.044),(.29,.588,.732),.293,1380,1080)
+    for o,t,n in teile:
+        o.hide_render = t not in ('kopf','grip','bandA','bandB')
+    ansicht('07_Klemme',(.17,.61,.90),(0,.305,.758),.195,1420,1080)
