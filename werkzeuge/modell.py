@@ -204,9 +204,9 @@ def aufbau(studie, oben='Breite'):
         lager=Part.makeCylinder(8,4,V(0,0,c),Y).cut(Part.makeCylinder(5,6,V(0,-1,c),Y))
         form(ybau,'Lagerring '+side+' • Ø schematisch',lager,(x,'LaengeY+22 mm','Traeger'),'stahl')
     profil(zbau,'Querprofil vorne oben',('-Breite/2',10,'Portal-10 mm'),'x',40,20,'Breite','schwarz')
-    # Die dritte Führung sitzt rechts vorn. Die Richtung der Montagefläche ist vorläufig.
-    box(achsen,'Z-Schiene vorne rechts',('Breite/2-55 mm',2.5,0),(15,15,'LaengeZ'),'stahl')
-    wagen(achsen,'Z vorne rechts',('Breite/2-40 mm',10,'BettZ-Hubversatz' if studie else 'WagenVorn'),Z,-X)
+    # Rechter Frontpfosten, Rückseite bei Y=20. Der Wagen zeigt zur LED (+Y).
+    box(achsen,'Z-Schiene vorne rechts',('Breite/2-27.5 mm',20,0),(15,15,'LaengeZ'),'stahl')
+    wagen(achsen,'Z vorne rechts',('Breite/2-20 mm',20,'BettZ-Hubversatz' if studie else 'WagenVorn'),Z,Y)
     profil(ybau,'Hintere Querstrebe',(f'-{oben}/2+40 mm','LaengeY+10 mm','Traeger+10 mm'),
            'x',20,20,f'{oben}-80 mm','petrol')
     box(ybau,'LED-Leiste hinten',(f'-{oben}/2+42 mm','LaengeY+7 mm','Traeger-2 mm'),
@@ -309,9 +309,9 @@ def betttraeger():
                        ('vorne rechts','VorneX','VorneY',1)]:
         front=n.startswith('vorne')
         if front:
-            kontur=[(-13,-12),(6,-12),(20,-34),(24,-34),(24,-6),(15,12),(15,53),(-8,53),(-13,10)]
-            anlage=Part.makeBox(6,30,40,V(24,-36,-28))
-            px,py=3,44
+            kontur=[(-25,1),(-14,-14),(13,-14),(39,18),(78,18),(78,35),(35,35),(-2,55),(-25,55)]
+            anlage=Part.makeBox(32,6,40,V(46,18,-28))
+            px,py=-12,45
         else:
             kontur=[(-14,-13),(13,-13),(16,23),(-16,23),(-28,23),(-38,40),(-59,40),(-59,20),(-26,5)]
             anlage=Part.makeBox(32,6,40,V(-16,23,-28))
@@ -340,6 +340,10 @@ def pruefen(d,studie):
     l,r,f=[teil(name) for name in ('Z links','Z rechts','Z vorne rechts')]
     assert abs(r.XMin-l.XMax-m.LichteWeite.Value)<1e-5
     assert abs(r.YMin-f.YMax-m.LichteTiefe.Value)<1e-5
+    pf=next(o.Shape.BoundBox for o in d.Objects if o.Label=='Hohe Säule rechts')
+    sch=next(o.Shape.BoundBox for o in d.Objects if o.Label=='Z-Schiene vorne rechts')
+    assert abs(pf.YMax-sch.YMin)<1e-5 and abs(pf.Center.x-f.Center.x)<1e-5
+    assert abs(f.YMax-pf.YMax-28)<1e-5 and f.XLength==34
     if studie:
         assert abs(r.ZLength-46)<1e-5
         assert abs(next(o.Shape.BoundBox for o in d.Objects if o.Label=='Z links • Kappe B').ZMax-

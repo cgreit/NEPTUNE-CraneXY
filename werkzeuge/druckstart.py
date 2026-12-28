@@ -24,16 +24,14 @@ def lese(stl):
         f.append(tri)
         kanten.update(zip(tri,tri[1:]+tri[:1]))
     assert all(n == kanten[b,a] == 1 for (a,b),n in kanten.items())
-    assert min(p[2] for p in v) == 0
+    assert abs(min(p[2] for p in v)) < 1e-5
     return v, f
 
-def paket():
-    OUT.mkdir(exist_ok=True)
-    datei = OUT/'A_Druckplatte.3mf'
+def schreibe_3mf(datei, teile):
     m = ET.Element('model',unit='millimeter',xmlns='http://schemas.microsoft.com/3dmanufacturing/core/2015/02')
     r = ET.SubElement(m,'resources')
     build = ET.SubElement(m,'build')
-    for nr,(name,x,y) in enumerate(A,1):
+    for nr,(name,x,y) in enumerate(teile,1):
         punkte, flaechen = lese(SRC/(name+'.stl'))
         obj = ET.SubElement(r,'object',id=str(nr),type='model',name=Path(name).name)
         mesh = ET.SubElement(obj,'mesh')
@@ -43,11 +41,16 @@ def paket():
             ET.SubElement(v,'vertex',x=f'{a:.8f}',y=f'{b:.8f}',z=f'{c:.8f}')
         for a,b,c in flaechen:
             ET.SubElement(t,'triangle',v1=str(a),v2=str(b),v3=str(c))
-        ET.SubElement(build,'item',objectid=str(nr),transform=f'1 0 0 0 1 0 0 0 1 {103+x} {139+y} 0')
+        ET.SubElement(build,'item',objectid=str(nr),transform=f'1 0 0 0 1 0 0 0 1 {x} {y} 0')
     with zipfile.ZipFile(datei,'w',zipfile.ZIP_DEFLATED) as z:
         z.writestr('[Content_Types].xml','<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>')
         z.writestr('_rels/.rels','<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>')
         z.writestr('3D/3dmodel.model',ET.tostring(m,encoding='utf-8',xml_declaration=True))
+
+def paket():
+    OUT.mkdir(exist_ok=True)
+    datei = OUT/'A_Druckplatte.3mf'
+    schreibe_3mf(datei, [(n,103+x,139+y) for n,x,y in A])
     (SRC/datei.name).write_bytes(datei.read_bytes())
     with zipfile.ZipFile(OUT/'CraneXY-Druckstart.zip','w',zipfile.ZIP_DEFLATED) as z:
         z.write(SRC/'Start.txt','Start.txt')
