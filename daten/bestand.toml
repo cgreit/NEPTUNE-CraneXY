@@ -80,14 +80,16 @@ hinweis = "Foto 5 zeigt eine ähnliche Markierung wie Foto 6. Alle drei Wagen no
 achse = "X"
 anzahl = 1
 wagen_markierung = "HGH15CA"
-lochraster_ca_mm = [27,27]
-raster_hinweis = "Grobe Angabe zum Schlitten. Zuordnung zum X-Wagen für den Entwurf angenommen. X und Z getrennt prüfen."
+lochraster_ca_mm = [26,26]
+raster_hinweis = "Lehre ohne Kerben an X und beiden Y-Wagen bestätigt. Keine Aussage über Z."
+querprofil_mm = 540
+laenge_mm = 600
 quelle = "Foto 6, lesbar. Keine Bestätigung des Herstellers."
-# laenge_mm =
 
 [[linearschienen]]
 achse = "Y"
 anzahl = 2
+lochraster_ca_mm = [26,26]
 quelle = "Fotos 1, 2, 3 und 6, je ein Wagen erkennbar"
 # laenge_mm =
 
