@@ -5,13 +5,13 @@ from xml.etree import ElementTree as ET
 
 base=SRC/'06'
 d=base/'Platten'
-def platzieren(name,zeilen):
+def platzieren(name,zeilen,version="06"):
     a=9
     rows=[]
     for row in zeilen:
         teile=[]
         for n in row:
-            if not n.startswith(('passproben/','vergleich/')):n='06/'+n
+            if not n.startswith(('passproben/','vergleich/')):n=version+'/'+n
             v,f=lese(SRC/(n+'.stl'))
             x,y,z=zip(*v)
             teile.append((n,min(x),min(y),max(x)-min(x),max(y)-min(y)))
@@ -27,7 +27,7 @@ def platzieren(name,zeilen):
             obj.append((n,round(x-dx,5),round(y-dy+(h-t)/2,5)))
             x+=b+a
         y+=h+a
-    pfad=d/(name+'.3mf')
+    pfad=SRC/version/'Platten'/(name+'.3mf')
     schreibe_3mf(pfad,obj)
     with ZipFile(pfad) as z:
         assert z.testzip() is None
