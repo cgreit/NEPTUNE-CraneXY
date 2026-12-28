@@ -2,7 +2,17 @@
 
 CoreXY-Umbau eines ELEGOO Neptune 4 Max mit drei unabhängigen Z-Antrieben, einem wechselbaren Flachbanddruckkopf und Klipper. Ziel ist eine Druckfläche von 420 × 420 mm auf dem vorhandenen Bett.
 
-**Jetzt druckbar** · [Platte A mit vier Maßproben als 3MF](druck/A_Druckplatte.3mf) · [Einzel-STL und bedingtes Tischmuster](druck/README.md) · [Kurzanleitung](druck/Start.txt)
+## 06 · Montageprobe mit korrigierter Frontschiene
+
+**[Zuerst die acht Maßproben drucken](druck/06/Platten/00_Zuerst.3mf)** · [Dateiauswahl, Stückliste und Montagereihenfolge](druck/06/README.md) · [Druckplatten](druck/06/Platten) · [Einzelteile für Z](druck/06/Z) · [Einzelteile für den Kopf](druck/06/Kopf)
+
+Die Schiene sitzt an der Rückseite des rechten Frontpfostens. Ihre Wagenfläche zeigt zur LED. Der vordere Motor steht links neben dem Pfosten und treibt die T8 direkt an. Der Kopf hat einen abnehmbaren Träger, zwei Gebläsehalter, drei Luftkanäle und eine separate Eddy-Aufnahme. Die lokale Baugruppe steht unter `lokal/06/CAD/`. Die Druckteile sind für kalte, separat abgestützte Passproben ausgelegt. Heizbetrieb, motorische Bewegung und die Lastaufnahme des Betts sind offen.
+
+![Draufsicht mit korrigiertem rechten Wagen und drei T8-Achsen](docs/bilder/Messpunkte.svg)
+
+## Ältere Versuche bis 05
+
+**Erste Passproben** · [Platte A mit vier Maßproben als 3MF](druck/A_Druckplatte.3mf) · [Einzel-STL und bedingtes Tischmuster](druck/README.md) · [Kurzanleitung](druck/Start.txt)
 
 **Entwurf 05** · [Modularer Kopf mit Micro-Swiss-Bauraum und separater Eddy](docs/kopf05.md)
 
@@ -34,7 +44,7 @@ Die lokale Variante 04b unter `lokal/420/` kombiniert den Max/Plus-Referenzkopf 
 
 Beide FreeCAD-Dokumente enthalten die Tabelle **00 Maße und Annahmen**. Grün steht für Eingaben des Erbauers, Gelb für vorläufige Werte und Blau für Formeln. Das ehemalige Gegenlager ist im Abschnitt „Y-Träger“ enthalten. Seine vier Messwerte stehen in [bestand.toml](daten/bestand.toml). Für die Strebe in der Studie zuerst den Wert „Stab“ auf die Länge zwischen den Bohrungsmitten setzen. „Absenkung“ ist der Abstand der **neuen** Aufnahme unter der Y-Profiloberkante. „UntenY“ berechnet die Position ab Gehäusefront. Der Stab muss länger sein als die Höhendifferenz der beiden Augen.
 
-Die Konsolenkonturen und die Winkelbleche sind vereinfachte, feste Formen. Sie laufen mit ihren jeweiligen Bezugspunkten mit. Bei geänderten Achsabständen müssen Konturen, Auflagen und Wangen neu abgestimmt werden. Die [Skizze](docs/bilder/Messpunkte.svg) zeigt den Stand 02 und wird separat gepflegt. Geänderte Tabellenwerte in FreeCAD werden nicht automatisch in die TOML-Dateien zurückgeschrieben. Ein Neuaufbau ersetzt die generierten CAD-Dateien. Eigene Varianten unter anderem Namen speichern.
+Die Konsolenkonturen und die Winkelbleche sind vereinfachte, feste Formen. Sie laufen mit ihren jeweiligen Bezugspunkten mit. Bei geänderten Achsabständen müssen Konturen, Auflagen und Wangen neu abgestimmt werden. Die [Skizze](docs/bilder/Messpunkte.svg) zeigt die Rahmenmaße und die vorgeschlagenen Auflageorte aus 06. Geänderte Tabellenwerte in FreeCAD werden nicht automatisch in die TOML-Dateien zurückgeschrieben. Ein Neuaufbau ersetzt die generierten CAD-Dateien. Eigene Varianten unter anderem Namen speichern.
 
 ## Reproduzieren und prüfen
 
