@@ -2,7 +2,7 @@
 
 **Für die [31er-Platte aus 08](../08/README.md)** sind die ersten vier Platten 00 bis 03 bereits enthalten. Aus dieser Liste danach nur die passende 04 wählen. Die Hülsenmaße unten gelten für die BZ-3D-Rollen mit 13 mm Nennhöhe.
 
-**Starte mit [00 · beide Sättel für 26 mm](Platten/00_Saettel_26.3mf).** Das ist die Verbindung vom linken und rechten Y-Wagen zum 540-mm-Querprofil. Die vorhandene Lehre **ohne Kerben** hat an X und beiden Y-Wagen gepasst. Die 27er-Lehre weglegen. Z separat prüfen. Für den Kopf weiterhin die [Wagenplatte 26 aus 06](../06/Platten/03_Wagen_26.3mf) verwenden.
+**Starte mit [00 · beide Sättel für 26 mm](Platten/00_Saettel_26.3mf).** Das ist die Verbindung vom linken und rechten Y-Wagen zum 540-mm-Querprofil. Die vorhandene Lehre **ohne Kerben** hat an X, beiden Y-Wagen und allen drei Z-Wagen gepasst. Die 27er-Lehre weglegen. Für den Kopf weiterhin die [Wagenplatte 26 aus 06](../06/Platten/03_Wagen_26.3mf) verwenden.
 
 **Kalte Montageprobe.** Netz trennen, Bett und Brücke unabhängig gegen Fallen und Kippen sichern. Stromlos, kalt und zunächst ohne Riemenspannung prüfen. Keine Referenzfahrt. Erst die Führungen einzeln von Hand testen. Die Steifigkeit der Druckteile unter Last, die Lagerung und die Temperaturfestigkeit am Gerät sind offen. Keine Gehäusebohrungen aus dieser Studie übertragen.
 
@@ -38,6 +38,14 @@ Die beiden Motorwinkel haben verschiedene Rückenstärken je nach Breite. Alle v
 - **Bereits fest montierte, mittige Schienen** mit 483 bzw. 484 mm Achsabstand können die gleichen Sättel verwenden. In dieser zweiten Prüfung bleiben alte Winkel und Wangen wie in 06. Die Sättel verschieben sich über die Nut des X-Profils. Eine mittige Befestigung braucht eine dafür vorhandene tragfähige Metallaufnahme. Zwischen zwei Nuten liegt nicht automatisch ein Gewinde. Bei fehlender Montagefläche oder störendem Winkel die Heckteile zurückstellen.
 
 **3 · Antrieb.** Je ein baugleicher Motor 42-40, 31 × 31 Lochbild, Pilotbund Ø 22, freie Welle Ø 5, im Modell 20 mm lang. Das dickste Aggregat bleibt draußen. Nur Wellen mit genügend freiem Sitz und zugänglicher Klemmung verwenden. Die 20T-Scheibe muss für 9 mm Breite reichen. Ø 25 ist der Durchlass im Motorwinkel. Die Lage der Nabe und der Madenschraube mit der echten Welle zuerst am Tisch prüfen. Das Modell nimmt eine 5 mm lange Nabe zum Motor hin an.
+
+## Option mit zwei 6-mm-Riemen
+
+Je ein 2GT-Riemen auf A und B. Die 9-mm-Auslegung unten bleibt der Referenzstand. Bei identischer Teilung und 20T bleiben Übersetzung und Sollweg gleich. Pro Riemen ergeben sich in Mittelstellung rund 2,33 m inklusive Klemmenden. Erst am Aufbau ablängen.
+
+Bei gleichem Aufbau und gleicher freier Länge hat der schmalere Riemen näherungsweise zwei Drittel der axialen Steifigkeit. Bei gleicher Zugkraft dehnt er sich damit etwa 50 % mehr. Das ist eine [Abschätzung für den Zugstrang](https://www.gates.com/content/dam/documents-library/whitepapers/timing-belt-theory-white-paper.pdf#page=13). Wie stark der Druckkopf schwingt, hängt auch von der bewegten Masse, den Haltern und der Beschleunigung ab.
+
+**Vor dem Komplettdruck** zwei Motorritzel 20T, sechs gelagerte 20T und zwei gelagerte glatte Rollen mit Lauf-Ø 12 prüfen. Die Halter haben Ø-5-Achsen. Je Rollentyp Lagerbohrung, Höhe über die Innenringe, Borddurchmesser und freie Laufbreite messen. Die Hülsen unten gelten nur für die dort beschriebene Bauhöhe. Die Bänder mittig auf den bisherigen Ebenen führen. Die schmalere Auflage in den Backen und den seitlichen Lauf am echten Aufbau kalt prüfen. Die Z-Platte A bleibt unabhängig davon.
 
 ## Was zusätzlich gebraucht wird
 
