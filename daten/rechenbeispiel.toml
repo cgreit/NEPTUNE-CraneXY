@@ -8,6 +8,7 @@ rechts_versetzt = [[-200, 0], [200, 200], [200, -200]]
 # Planungsvariante mit drei Auflagen bei (-190,325), (190,325), (165,75) im Gehäuse.
 # Hier relativ zu (0,285). Die eingetragenen Massen sind weiterhin reine Beispieldaten.
 traeger_400 = [[-190, 40], [190, 40], [165, -210]]
+crane_06 = [[-190, 91], [190, 91], [166, -210]]
 
 [last]
 masse_tragwerk_kg = 7.0

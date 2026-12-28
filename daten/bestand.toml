@@ -58,6 +58,7 @@ lichte_weite_wagen_mm = 444
 lichte_tiefe_wagen_mm = 297
 bezug = "In X Innenkante zu Innenkante, in Y freier Abstand zum vorderen rechten Wagen. Keine Mittenmaße."
 unabhaengig = true
+montage_vorne = "Rechter vorderer Pfosten, auf der Rückseite. Schlitten zeigt nach hinten zur LED (+Y). Vom Erbauer bestätigt."
 orte = ["Originalsäule links", "Originalsäule rechts", "vorne rechts"]
 quelle = "Bestätigung im Chat, Fotos 1 bis 5"
 
