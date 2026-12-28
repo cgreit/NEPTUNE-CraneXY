@@ -1,5 +1,7 @@
 # NEPTUNE-CraneXY 07 · X, Y und die beiden Riemen
 
+**Für die [31er-Platte aus 08](../08/README.md)** sind die ersten vier Platten 00 bis 03 bereits enthalten. Aus dieser Liste danach nur die passende 04 wählen. Die Hülsenmaße unten gelten für die BZ-3D-Rollen mit 13 mm Nennhöhe.
+
 **Starte mit [00 · beide Sättel für 26 mm](Platten/00_Saettel_26.3mf).** Das ist die Verbindung vom linken und rechten Y-Wagen zum 540-mm-Querprofil. Die vorhandene Lehre **ohne Kerben** hat an X und beiden Y-Wagen gepasst. Die 27er-Lehre weglegen. Z separat prüfen. Für den Kopf weiterhin die [Wagenplatte 26 aus 06](../06/Platten/03_Wagen_26.3mf) verwenden.
 
 **Kalte Montageprobe.** Netz trennen, Bett und Brücke unabhängig gegen Fallen und Kippen sichern. Stromlos, kalt und zunächst ohne Riemenspannung prüfen. Keine Referenzfahrt. Erst die Führungen einzeln von Hand testen. Die Steifigkeit der Druckteile unter Last, die Lagerung und die Temperaturfestigkeit am Gerät sind offen. Keine Gehäusebohrungen aus dieser Studie übertragen.
@@ -44,10 +46,10 @@ Ein kleines seitliches Innensechskantloch an einer Nabe spricht für eine **Made
 | Stück | Bauteil | Maß oder Verwendung |
 |---:|---|---|
 | 2 | 20T-Antrieb für 2GT, 2 mm Teilung, 9 mm breit, Ø 5 | Je einer pro Motor. Echte Breite zwischen den Borden und Wellenlänge messen |
-| 6 | [Gelagerte Zahnrolle LDO-2GT-20TI-ID5-H14](https://ooznest.co.uk/wp-content/uploads/2020/02/2GT-Toothed-Idler-20-Tooth-5mm-Bore-9mm-Belt-Drawing.pdf#page=1) oder maßgleich | 20 Zähne, für 9 mm, Ø 5 innen, Höhe 14, Bord Ø 15. Vier hinten und je eine außen am X-Arm |
-| 2 | [Gelagerte glatte Rolle LDO-2GT-20I-ID5-H14](https://ooznest.co.uk/wp-content/uploads/2020/02/2GT-Toothed-Idler-5mm-Bore-9mm-Belt-Drawing.pdf#page=1) oder maßgleich | Für 9 mm, Ø 5 innen, Lauffläche Ø 12, Höhe 14, Bord Ø 15. Je eine innen am X-Arm, nur am Riemenrücken |
+| 6 | [BZ 3D 20T mit Lager](https://www.amazon.de/dp/B0CNRWDD1H) | Für 9 mm, Ø 5 innen, Höhe 13, Bord Ø 18. Vier hinten und je eine außen am X-Arm |
+| 2 | [BZ 3D glatt mit Lager](https://www.amazon.de/dp/B0CNRWF6J8) | Für 9 mm, Ø 5 innen, Lauffläche Ø 12, Höhe 13, Bord Ø 18. Je eine innen am X-Arm, nur am Riemenrücken |
 | 4 + 2 | Stahlachsen mit glattem Ø-5-Sitz und M5-Sicherung | 4 bewegte Achsen ca. 70 mm unter Kopf, 2 Heckachsen ca. 75 mm. Klemmstrecke 60,5 / 65. Gewinde außerhalb der Lager. Kopfhöhe am Arm höchstens 4,0 bei Ø 10. Innenringe dürfen kein Gewinde berühren |
-| 8 + 2 + 4 | Präzisionshülsen für Ø 5 | 8 × 5 mm, 2 × 8 mm, 4 × 27 mm. Modell Ø 7 außen, 5,1 innen. Außenmaß nach Innenring wählen. Vorhandene Ø 8 × 5 nur verwenden, wenn sie Dichtung und Außenring freilassen |
+| 8 + 2 + 4 | Präzisionshülsen für Ø 5 | 8 × 5,5 mm, 2 × 9 mm, 4 × 27,5 mm. Modell Ø 7 außen, 5,1 innen. Außenmaß nach Innenring wählen. Vorhandene Ø 8 × 5 nur verwenden, wenn sie Dichtung und Außenring freilassen |
 | 8 | M5 × 75 für die vier Türme | Je zwei Schrauben von unten, flacher Kopf, Klemmlänge 65 mm. Für Türme und Rollenachsen zusammen 14 Sicherungsmuttern M5 plus passende Scheiben. Reale Gewindelänge prüfen |
 | 8 | M4 für die beiden Y-Wagen | Ø 4,6 Durchgang, 6,5 mm Material. M4 × 10 ergibt 3,5 mm Eingriff. M4 × 12 mit 1,5-mm-Scheibe ergibt 4 mm. Kopf und Scheibe zusammen höchstens Ø 8,8 und 5 mm hoch. Auf erlaubte Gewindetiefe abstimmen |
 | 24 | M5 mit passenden Nutensteinen | 4 oben durch 11 mm Arm, 4 hinten durch 12 mm Sattel, 6 durch die Motorwangen mit 8 / 7,5 mm, 4 am Frontpfosten durch insgesamt 9,5 mm, 6 am Heck durch 24,5 / 24 mm. Dazu Scheibendicke und erlaubten Eingriff in die Nut rechnen. M5 × 20 passt nicht pauschal |
@@ -75,11 +77,11 @@ Ein kleines seitliches Innensechskantloch an einer Nabe spricht für eine **Made
 | A · orange · 91 mm über Oberkante Y-Profil | Klemme links unten → außen am linken Arm 20T → Heck links unten → hinter der LED quer zum Heck rechts unten → außen nach vorn zum rechten Motor → um dessen Vorderseite 180° herum → auf der Innenspur zurück zum rechten Arm, glatte Rolle → Klemme rechts unten |
 | B · blau · 113 mm über Oberkante Y-Profil | Klemme rechts oben → außen am rechten Arm 20T → Heck rechts oben → hinten quer zum Heck links oben → außen nach vorn zum linken Motor → um dessen Vorderseite 180° herum → auf der Innenspur zurück zum linken Arm, glatte Rolle → Klemme links oben |
 
-**Stapel jeweils von der Grundplatte zum Deckel.** Freie Höhe 46 mm. Die beiden Rollen hinten müssen sich unabhängig drehen lassen. Die Anschläge der Hülsen auf den realen Lagerinnenringen kontrollieren, auch wenn die Gesamthöhe passt.
+**BZ 3D · Stapel jeweils von der Grundplatte zum Deckel.** Die neue Rechnung nimmt 13 mm wirksame Breite von Innenring zu Innenring, mittige Laufbahn, Borde Ø 18 und im Modell 11 mm lichte Breite an. Beide Varianten bei Ankunft nachmessen. Ein Überstand am Lager ändert die nötige Hülsenlänge. Die Antriebsräder bleiben separat. Freie Höhe 46 mm. Die beiden Rollen hinten müssen sich unabhängig drehen lassen. Die Anschläge der Hülsen auf den realen Lagerinnenringen kontrollieren, auch wenn die Gesamthöhe passt.
 
-- Beide Heckachsen jeweils 5 / Zahnrolle 14 / 8 / Zahnrolle 14 / 5.
-- Links außen und rechts innen jeweils 5 / Rolle 14 / 27. Links Zahnrolle, rechts glatt.
-- Rechts außen und links innen jeweils 27 / Rolle 14 / 5. Rechts Zahnrolle, links glatt.
+- Beide Heckachsen jeweils 5,5 / Zahnrolle 13 / 9 / Zahnrolle 13 / 5,5.
+- Links außen und rechts innen jeweils 5,5 / Rolle 13 / 27,5. Links Zahnrolle, rechts glatt.
+- Rechts außen und links innen jeweils 27,5 / Rolle 13 / 5,5. Rechts Zahnrolle, links glatt.
 
 **Die fünf Meter zunächst ungeteilt lassen.** Motoren auf Mitte des 10-mm-Verstellwegs stellen. Den Verlauf je Ebene zuerst mit einem unelastischen Streifen kontrollieren. Danach den echten Riemen für jede Bahn einzeln spannungsfrei auflegen und an beiden Klemmen markieren. Überstand beim Anhalten seitlich wegführen. Vor dem Schnitt die beiden markierten Längen samt Klemmung, Zahnposition und Reserve addieren. Der Platz für freie Enden zwischen den zwei Trägern ist begrenzt. Keine Schlaufen in den Kopf führen.
 

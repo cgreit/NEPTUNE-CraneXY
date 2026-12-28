@@ -118,32 +118,32 @@
 <text x="62" y="836" text-anchor="start" font-size="24" fill="#162f42" font-weight="700">Rollen und Distanzhülsen</text>
 <text x="1394" y="836" text-anchor="end" font-size="17" fill="#465f70" font-weight="400">Je Achse von der Grundplatte zum Deckel   /   alle Maße in mm</text>
 <text x="63" y="898" text-anchor="start" font-size="18" fill="#162f42" font-weight="600">Heck links + rechts</text>
-<rect x="410" y="870" width="66" height="44" rx="6" fill="#e0e9ed"/>
-<text x="443" y="899" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5</text>
-<rect x="480" y="870" width="192" height="44" rx="6" fill="#ce530b"/>
-<text x="576" y="899" text-anchor="middle" font-size="18" fill="white" font-weight="700">20T</text>
-<rect x="676" y="870" width="108" height="44" rx="6" fill="#e0e9ed"/>
-<text x="730" y="899" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">8</text>
-<rect x="788" y="870" width="192" height="44" rx="6" fill="#0074b2"/>
-<text x="884" y="899" text-anchor="middle" font-size="18" fill="white" font-weight="700">20T</text>
-<rect x="984" y="870" width="66" height="44" rx="6" fill="#e0e9ed"/>
-<text x="1017" y="899" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5</text>
+<rect x="410" y="870" width="73.0" height="44" rx="6" fill="#e0e9ed"/>
+<text x="446.5" y="899" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5,5</text>
+<rect x="487.0" y="870" width="178" height="44" rx="6" fill="#ce530b"/>
+<text x="576.0" y="899" text-anchor="middle" font-size="18" fill="white" font-weight="700">20T</text>
+<rect x="669.0" y="870" width="122" height="44" rx="6" fill="#e0e9ed"/>
+<text x="730.0" y="899" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">9</text>
+<rect x="795.0" y="870" width="178" height="44" rx="6" fill="#0074b2"/>
+<text x="884.0" y="899" text-anchor="middle" font-size="18" fill="white" font-weight="700">20T</text>
+<rect x="977.0" y="870" width="73.0" height="44" rx="6" fill="#e0e9ed"/>
+<text x="1013.5" y="899" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5,5</text>
 <text x="1080" y="898" text-anchor="start" font-size="18" fill="#162f42" font-weight="500">Beide Rollen verzahnt</text>
 <text x="63" y="965" text-anchor="start" font-size="18" fill="#162f42" font-weight="600">Arm links außen  ·  rechts innen</text>
-<rect x="410" y="937" width="66" height="44" rx="6" fill="#e0e9ed"/>
-<text x="443" y="966" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5</text>
-<rect x="480" y="937" width="192" height="44" rx="6" fill="#ce530b"/>
-<text x="576" y="966" text-anchor="middle" font-size="18" fill="white" font-weight="700">A</text>
-<rect x="676" y="937" width="374" height="44" rx="6" fill="#e0e9ed"/>
-<text x="863" y="966" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">27</text>
+<rect x="410" y="937" width="73.0" height="44" rx="6" fill="#e0e9ed"/>
+<text x="446.5" y="966" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5,5</text>
+<rect x="487.0" y="937" width="178" height="44" rx="6" fill="#ce530b"/>
+<text x="576.0" y="966" text-anchor="middle" font-size="18" fill="white" font-weight="700">A</text>
+<rect x="669.0" y="937" width="381.0" height="44" rx="6" fill="#e0e9ed"/>
+<text x="859.5" y="966" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">27,5</text>
 <text x="1080" y="965" text-anchor="start" font-size="18" fill="#162f42" font-weight="500">Links 20T, rechts glatt</text>
 <text x="63" y="1032" text-anchor="start" font-size="18" fill="#162f42" font-weight="600">Arm rechts außen  ·  links innen</text>
-<rect x="410" y="1004" width="374" height="44" rx="6" fill="#e0e9ed"/>
-<text x="597" y="1033" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">27</text>
-<rect x="788" y="1004" width="192" height="44" rx="6" fill="#0074b2"/>
-<text x="884" y="1033" text-anchor="middle" font-size="18" fill="white" font-weight="700">B</text>
-<rect x="984" y="1004" width="66" height="44" rx="6" fill="#e0e9ed"/>
-<text x="1017" y="1033" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5</text>
+<rect x="410" y="1004" width="381.0" height="44" rx="6" fill="#e0e9ed"/>
+<text x="600.5" y="1033" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">27,5</text>
+<rect x="795.0" y="1004" width="178" height="44" rx="6" fill="#0074b2"/>
+<text x="884.0" y="1033" text-anchor="middle" font-size="18" fill="white" font-weight="700">B</text>
+<rect x="977.0" y="1004" width="73.0" height="44" rx="6" fill="#e0e9ed"/>
+<text x="1013.5" y="1033" text-anchor="middle" font-size="18" fill="#162f42" font-weight="700">5,5</text>
 <text x="1080" y="1032" text-anchor="start" font-size="18" fill="#162f42" font-weight="500">Rechts 20T, links glatt</text>
-<text x="62" y="1102" text-anchor="start" font-size="18" fill="#087965" font-weight="600">46 mm lichte Höhe. Rollen je 14 mm. Nur die Lagerinnenringe abstützen. Die Riemen bleiben auf ihrer Ebene.</text>
+<text x="62" y="1102" text-anchor="start" font-size="18" fill="#087965" font-weight="600">46 mm lichte Höhe. BZ 3D je 13 mm. Nur die Lagerinnenringe abstützen. Die Riemen bleiben auf ihrer Ebene.</text>
 </svg>
